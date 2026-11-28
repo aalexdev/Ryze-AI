@@ -40,3 +40,47 @@ ryze/
 ├── config.py              # Configurações, permissões e variáveis de ambiente
 ├── register_owner.py      # Script para cadastrar o rosto do Administrador
 └── main.py                # Ponto de entrada da aplicação
+```
+
+## Instalação e Configuração
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/seu-usuario/ryze.git
+   cd ryze
+   ```
+
+2. **Crie e ative um ambiente virtual:**
+   ```bash
+   python -m venv .venv
+   # Windows:
+   .venv\Scripts\activate
+   # Linux/macOS:
+   source .venv/bin/activate
+   ```
+
+3. **Instale as dependências:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure as variáveis de ambiente:**
+   Crie um arquivo `.env` na raiz do projeto com a chave do provedor de IA desejado:
+   ```env
+   LLM_PROVIDER=gemini
+   GEMINI_API_KEY=sua_chave_aqui
+   GEMINI_MODEL=gemini-3.1-flash-lite
+   ```
+
+5. **Cadastre o Administrador e inicie o RYZE:**
+   ```bash
+   python register_owner.py
+   python main.py
+   ```
+
+## Tecnologias Utilizadas
+
+- **Interface Gráfica:** Python, `customtkinter`, `tkinter`
+- **Visão Computacional:** `opencv-contrib-python`, `numpy`
+- **Áudio e Voz:** `edge-tts`, `miniaudio`, `sounddevice`, `SpeechRecognition`
+- **Sistema:** `psutil`, `python-dotenv`
