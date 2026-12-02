@@ -11,7 +11,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
         
 - **Reconhecimento Facial Local e Controle de Acesso:**     
   - Processamento 100% offline usando OpenCV (`Haar Cascade` + `LBPH`), sem dependência de bancos externos ou nuvem.      
-  - Autenticação sob demanda ao iniciar o sistema e troca rápida de perfil pelo botão **Trocar Usuário** no cabeçalho, economizando recursos de CPU. 
+  - Autenticação sob demanda ao iniciar o sistema e troca rápida de perfil pelo botão **Trocar Usuário** no cabeçalho, economizando recursos de CPU.   
   - Cadastro silencioso de novos usuários e matriz de permissões por nível (`Administrador`, `Cadastrado` e `Visitante`) para proteger ações sensíveis no computador.  
   
 - **Voz Neural & Reconhecimento de Fala (STT / TTS):** 
