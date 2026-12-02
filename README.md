@@ -8,7 +8,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
   - Tela cheia sem bordas com painel de telemetria em tempo real (gráfico de histórico de CPU e medidor circular animado de memória RAM).       
   - Esfera neural 3D interativa que reage dinamicamente aos estados do assistente (`STAND-BY`, `OUVINDO`, `PROCESSANDO` e `FALANDO`) e à amplitude real da voz.      
   - Terminal de conversa com respostas exibidas em streaming.   
-      
+       
 - **Reconhecimento Facial Local e Controle de Acesso:**    
   - Processamento 100% offline usando OpenCV (`Haar Cascade` + `LBPH`), sem dependência de bancos externos ou nuvem.     
   - Autenticação sob demanda ao iniciar o sistema e troca rápida de perfil pelo botão **Trocar Usuário** no cabeçalho, economizando recursos de CPU. 
