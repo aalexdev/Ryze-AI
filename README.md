@@ -1,4 +1,4 @@
-# RYZE — Assistente Virtual Neural   
+# RYZE — Assistente Virtual Neural    
 
 Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interface HUD futurista em tela cheia, malha neural 3D interativa em tempo real, reconhecimento facial 100% local e síntese de voz neural em streaming.
        
