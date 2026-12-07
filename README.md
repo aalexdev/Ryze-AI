@@ -2,7 +2,7 @@
 
 Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interface HUD futurista em tela cheia, malha neural 3D interativa em tempo real, reconhecimento facial 100% local e síntese de voz neural em streaming.              
                
-## Principais Recursos                                          
+## Principais Recursos                                           
          
 - **Interface HUD Futurista (CustomTkinter + Canvas 60 FPS):**   
   - Tela cheia sem bordas com painel de telemetria em tempo real (gráfico de histórico de CPU e medidor circular animado de memória RAM).          
