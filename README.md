@@ -22,7 +22,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
   - Suporte flexível a múltiplos provedores de LLM (**Google Gemini**, **OpenAI** ou **Ollama** local).
   - Execução de programas, pesquisas na web e geração automática de scripts de programação.
 
-## Estrutura do Projeto
+## Estrutura do Projeto 
 
 ```text
 ryze/
