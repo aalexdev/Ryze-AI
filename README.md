@@ -13,7 +13,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
   - Processamento 100% offline usando OpenCV (`Haar Cascade` + `LBPH`), sem dependência de bancos externos ou nuvem.        
   - Autenticação sob demanda ao iniciar o sistema e troca rápida de perfil pelo botão **Trocar Usuário** no cabeçalho, economizando recursos de CPU.      
   - Cadastro silencioso de novos usuários e matriz de permissões por nível (`Administrador`, `Cadastrado` e `Visitante`) para proteger ações sensíveis no computador.   
-   
+    
 - **Voz Neural & Reconhecimento de Fala (STT / TTS):** 
   - Escuta contínua por voz com detecção automática de atividade vocal (VAD) e filtro de ruído ambiente.
   - Voz neural masculina em português (`pt-BR-AntonioNeural` via `edge-tts` + `miniaudio` + `sounddevice`) com pipeline paralelo de baixa latência e dicionário fonético integrado.
