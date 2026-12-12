@@ -19,7 +19,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
   - Voz neural masculina em português (`pt-BR-AntonioNeural` via `edge-tts` + `miniaudio` + `sounddevice`) com pipeline paralelo de baixa latência e dicionário fonético integrado.
 
 - **Automação e Inteligência Artificial:**
-  - Suporte flexível a múltiplos provedores de LLM (**Google Gemini**, **OpenAI** ou **Ollama** local).
+  - Suporte flexível a múltiplos provedores de LLM (**Google Gemini**, **OpenAI** ou **Ollama** local). 
   - Execução de programas, pesquisas na web e geração automática de scripts de programação.
 
 ## Estrutura do Projeto 
