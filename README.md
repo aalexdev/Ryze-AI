@@ -20,7 +20,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
 
 - **Automação e Inteligência Artificial:**
   - Suporte flexível a múltiplos provedores de LLM (**Google Gemini**, **OpenAI** ou **Ollama** local). 
-  - Execução de programas, pesquisas na web e geração automática de scripts de programação.
+  - Execução de programas, pesquisas na web e geração automática de scripts de programação.  
 
 ## Estrutura do Projeto 
 
