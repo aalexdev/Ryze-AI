@@ -16,7 +16,7 @@ Assistente virtual de desktop em Python inspirado no JARVIS, equipado com interf
        
 - **Voz Neural & Reconhecimento de Fala (STT / TTS):**     
   - Escuta contínua por voz com detecção automática de atividade vocal (VAD) e filtro de ruído ambiente.   
-  - Voz neural masculina em português (`pt-BR-AntonioNeural` via `edge-tts` + `miniaudio` + `sounddevice`) com pipeline paralelo de baixa latência e dicionário fonético integrado.       
+  - Voz neural masculina em português (`pt-BR-AntonioNeural` via `edge-tts` + `miniaudio` + `sounddevice`) com pipeline paralelo de baixa latência e dicionário fonético integrado.         
 
 - **Automação e Inteligência Artificial:**
   - Suporte flexível a múltiplos provedores de LLM (**Google Gemini**, **OpenAI** ou **Ollama** local). 
